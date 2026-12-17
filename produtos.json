@@ -1,0 +1,17 @@
+[
+  {
+    "produto": "Teclado",
+    "categoria": "Perifericos",
+    "preco": 150.0
+  },
+  {
+    "produto": "Mouse",
+    "categoria": "Perifericos",
+    "preco": 80.0
+  },
+  {
+    "produto": "Monitor",
+    "categoria": "Video",
+    "preco": 900.0
+  }
+]
